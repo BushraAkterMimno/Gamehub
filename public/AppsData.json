@@ -1,0 +1,551 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknown's Battle Ground: PUBG",
+    "coverPhoto": "https://i.ibb.co.com/279RSBTx/HD-wallpaper-pubg-mobile-logo-pubg-logo-pubg-pubg-mobile-thumbnail.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co.com/4gMLJK1X/download-12.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty: Mobile is an action-packed shooter game that teaches quick reflexes and teamwork on the battlefield.",
+    "ratings": "4.7",
+    "developer": "Activision"
+  },
+
+  {
+    "id": "3",
+    "title": "Modern Combat 5",
+    "coverPhoto": "https://i.ibb.co.com/8DgPRfJY/download-13.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.gameloft.com/en/game/modern-combat-5/",
+    "description": "Modern Combat 5 is a modern warfare FPS game featuring tactical missions and intense online battles.",
+    "ratings": "4.6",
+    "developer": "Gameloft"
+  },
+
+  {
+    "id": "4",
+    "title": "Critical Ops",
+    "coverPhoto": "https://i.ibb.co.com/d4shL382/download-14.jpg",
+    "category": "FPS",
+    "downloadLink": "https://criticalopsgame.com/",
+    "description": "Critical Ops is a fast-paced shooter game where teamwork and precise aiming are key to victory.",
+    "ratings": "4.4",
+    "developer": "Critical Force"
+  },
+
+  {
+    "id": "5",
+    "title": "Bullet Force",
+    "coverPhoto": "https://i.ibb.co.com/v4TTCXkm/download-15.jpg",
+    "category": "FPS",
+    "downloadLink": "https://lucaswildgames.com/",
+    "description": "Bullet Force is a multiplayer online FPS game featuring a variety of weapons and maps.",
+    "ratings": "4.3",
+    "developer": "Lucas Wilde"
+  },
+
+  {
+    "id": "6",
+    "title": "Shadowgun Legends",
+    "coverPhoto": "https://i.ibb.co.com/nV0w2Tz/download-16.jpg",
+    "category": "FPS",
+    "downloadLink": "https://madfingergames.com/shadowgun-legends",
+    "description": "Shadowgun Legends is a sci-fi themed shooter game that combines missions, PvP battles, and an engaging storyline.",
+    "ratings": "4.5",
+    "developer": "MADFINGER Games"
+  },
+
+  {
+    "id": "7",
+    "title": "Dead Trigger 2",
+    "coverPhoto": "https://i.ibb.co.com/5htX9HnN/download-12.jpg",
+    "category": "FPS",
+    "downloadLink": "https://i.ibb.co.com/LX1gH3jJ/download-17.jpg",
+    "description": "Dead Trigger 2 is a zombie shooter game where players must fight to survive against endless hordes of the undead.",
+    "ratings": "4.4",
+    "developer": "MADFINGER Games"
+  },
+
+  {
+    "id": "8",
+    "title": "NOVA Legacy",
+    "coverPhoto": "https://i.ibb.co.com/NdfVJP2y/download-18.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.gameloft.com/en/game/nova-legacy/",
+    "description": "NOVA Legacy is a sci-fi shooter game where players battle for the future of the galaxy.",
+    "ratings": "4.3",
+    "developer": "Gameloft"
+  },
+
+  {
+    "id": "9",
+    "title": "Warface: Global Operations",
+    "coverPhoto": "https://i.ibb.co.com/yBFD8nvm/download-19.jpg",
+    "category": "FPS",
+    "downloadLink": "https://play.google.com/store/apps/details?id=com.my.warface.online.fps.pvp.action.shooter",
+    "description": "Warface is an online FPS game featuring real-time team battles and intense combat action.",
+    "ratings": "4.2",
+    "developer": "MY.GAMES"
+  },
+
+  {
+    "id": "10",
+    "title": "Apex Legends Mobile",
+    "coverPhoto": "https://i.ibb.co.com/39N0Z8NM/download-20.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "Apex Legends is a hero-based battle royale game where each character has unique abilities and playstyles.",
+    "ratings": "4.5",
+    "developer": "Electronic Arts"
+  },
+
+  {
+    "id": "11",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://i.ibb.co.com/SD3VKmK7/download-21.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt 9 is a high-speed racing game featuring real cars and stunning tracks.",
+    "ratings": "4.7",
+    "developer": "Gameloft"
+  },
+
+  {
+    "id": "12",
+    "title": "Need for Speed: No Limits",
+    "coverPhoto": "https://i.ibb.co.com/FNWt5tV/download-23.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.ea.com/games/need-for-speed/need-for-speed-no-limits",
+    "description": "Need for Speed: No Limits is a street racing game where speed and custom cars are the main attractions.",
+    "ratings": "4.6",
+    "developer": "Electronic Arts"
+  },
+
+  {
+    "id": "13",
+    "title": "Real Racing 3",
+    "coverPhoto": "https://i.ibb.co.com/JwdgyPx4/download-24.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.ea.com/games/real-racing/real-racing-3",
+    "description": "Real Racing 3 is a realistic racing game featuring real-world tracks and authentic cars.",
+    "ratings": "4.6",
+    "developer": "Electronic Arts"
+  },
+
+  {
+    "id": "14",
+    "title": "CSR Racing 2",
+    "coverPhoto": "https://i.ibb.co.com/JW1tTSv1/download-12.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.naturalmotion.com/csr-racing-2/",
+    "description": "CSR 2 is a drag racing game where speed and car customization are key to victory.",
+    "ratings": "4.5",
+    "developer": "NaturalMotion"
+  },
+
+  {
+    "id": "15",
+    "title": "Beach Buggy Racing 2",
+    "coverPhoto": "https://i.ibb.co.com/bjnxqqfP/download-13.jpg",
+    "category": "Racing",
+    "downloadLink": "https://vectorunit.com/games/beach-buggy-racing-2/",
+    "description": "Beach Buggy Racing 2 is a fun kart racing game featuring power-ups and entertaining tracks.",
+    "ratings": "4.4",
+    "developer": "Vector Unit"
+  },
+
+  {
+    "id": "16",
+    "title": "Hill Climb Racing 2",
+    "coverPhoto": "https://i.ibb.co.com/GfcR81Xd/download-14.jpg",
+    "category": "Racing",
+    "downloadLink": "https://fingersoft.com/games/hill-climb-racing-2/",
+    "description": "Hill Climb Racing 2 is a physics-based racing game featuring fun vehicles and hilly terrains.",
+    "ratings": "4.3",
+    "developer": "Fingersoft"
+  },
+
+  {
+    "id": "17",
+    "title": "Rebel Racing",
+    "coverPhoto": "https://i.ibb.co.com/3ypkVhY0/download-15.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.hutch.io/our-games/rebel-racing/",
+    "description": "Rebel Racing is an American-style road racing game that offers a real-time driving experience.",
+    "ratings": "4.4",
+    "developer": "Hutch Games"
+  },
+
+  {
+    "id": "18",
+    "title": "Traffic Rider",
+    "coverPhoto": "https://i.ibb.co.com/cKQrq0fJ/download-16.jpg",
+    "category": "Racing",
+    "downloadLink": "https://soneraltin.com/traffic-rider/",
+    "description": "Traffic Rider is a motorcycle racing game where players must speed through traffic to reach the finish line.",
+    "ratings": "4.5",
+    "developer": "Soner Kara"
+  },
+
+  {
+    "id": "19",
+    "title": "MotoGP Racing '23",
+    "coverPhoto": "https://i.ibb.co.com/yFx7fDc1/download-17.jpg",
+    "category": "Racing",
+    "downloadLink": "https://motogp.com/",
+    "description": "MotoGP Racing is a realistic racing game designed for motorcycle racing enthusiasts.",
+    "ratings": "4.3",
+    "developer": "WePlay Media"
+  },
+
+  {
+    "id": "20",
+    "title": "Hot Wheels Unlimited",
+    "coverPhoto": "https://i.ibb.co.com/hF98S9nD/download-18.jpg",
+    "category": "Racing",
+    "downloadLink": "https://budgestudios.com/en/apps/hot-wheels-unlimited/",
+    "description": "Hot Wheels Unlimited is a fun and fast-paced racing game for both kids and adults.",
+    "ratings": "4.2",
+    "developer": "Budge Studios"
+  },
+
+  {
+    "id": "21",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/TxD2vcQg/download-19.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "An open-world adventure game where players can explore a magical, battle-filled, and mysterious world.",
+    "ratings": "4.7",
+    "developer": "HoYoverse"
+  },
+
+  {
+    "id": "22",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/rRc8g0Sr/download-20.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a sandbox game where players can create infinite worlds using their imagination.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios"
+  },
+
+  {
+    "id": "23",
+    "title": "Terraria",
+    "coverPhoto": "https://i.ibb.co.com/zTPWr1bq/download-21.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://terraria.org/",
+    "description": "Terraria is a pixel-art adventure game where players engage in mining, building, and combat.",
+    "ratings": "4.6",
+    "developer": "Re-Logic"
+  },
+
+  {
+    "id": "24",
+    "title": "Oceanhorn",
+    "coverPhoto": "https://i.ibb.co.com/3Y8YW843/download-22.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://oceanhorn.com/",
+    "description": "Oceanhorn is an exciting adventure game inspired by the style of Zelda.",
+    "ratings": "4.4",
+    "developer": "Cornfox & Bros"
+  },
+
+  {
+    "id": "25",
+    "title": "The Room: Old Sins",
+    "coverPhoto": "https://i.ibb.co.com/gLk9jMZD/download-23.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.fireproofgames.com/games/the-room-old-sins",
+    "description": "The Room is a puzzle and mystery-based game where players need to use their intelligence to solve challenges.",
+    "ratings": "4.7",
+    "developer": "Fireproof Games"
+  },
+
+  {
+    "id": "26",
+    "title": "Monument Valley 2",
+    "coverPhoto": "https://i.ibb.co.com/Q7w6vTfb/download-25.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.ustwo.com/games/monument-valley-2",
+    "description": "Monument Valley 2 is an art-rich puzzle adventure game.",
+    "ratings": "4.8",
+    "developer": "ustwo games"
+  },
+
+  {
+    "id": "27",
+    "title": "Life is Strange",
+    "coverPhoto": "https://i.ibb.co.com/JwM5Rshq/download-26.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://lifeisstrange.square-enix-games.com/",
+    "description": "Life is Strange is a story-driven adventure game where players can manipulate time.",
+    "ratings": "4.5",
+    "developer": "Square Enix"
+  },
+
+  {
+    "id": "28",
+    "title": "Alto’s Odyssey",
+    "coverPhoto": "https://i.ibb.co.com/cX3zCL38/download-27.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://altosodyssey.com/",
+    "description": "Alto’s Odyssey is a serene, visually stunning sandboarding adventure game.",
+    "ratings": "4.7",
+    "developer": "Snowman"
+  },
+
+  {
+    "id": "29",
+    "title": "Grimvalor",
+    "coverPhoto": "https://i.ibb.co.com/1Y3q7NHg/download-28.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://direlight.com/grimvalor/",
+    "description": "Grimvalor is a dark fantasy action-adventure game.",
+    "ratings": "4.6",
+    "developer": "Direlight"
+  },
+
+  {
+    "id": "30",
+    "title": "Harry Potter: Hogwarts Mystery",
+    "coverPhoto": "https://i.ibb.co.com/WvpMC6ys/download-29.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.jamcity.com/games/harry-potter-hogwarts-mystery/",
+    "description": "Hogwarts Mystery is a magical adventure game for Harry Potter fans.",
+    "ratings": "4.4",
+    "developer": "Jam City"
+  },
+
+  {
+    "id": "31",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/6JWKcc0G/download-30.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Clash of Clans is a strategy game where players build their village and launch attacks on others.",
+    "ratings": "4.7",
+    "developer": "Supercell"
+  },
+
+  {
+    "id": "32",
+    "title": "Clash Royale",
+    "coverPhoto": "https://i.ibb.co.com/Y76DSxCj/download-31.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashroyale/",
+    "description": "Clash Royale is a card-based battle game where strategy is the key to victory.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  },
+
+  {
+    "id": "33",
+    "title": "Boom Beach",
+    "coverPhoto": "https://i.ibb.co.com/mCW1zfhL/download-32.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/boombeach/",
+    "description": "Boom Beach is a soldier- and island-based strategy game.",
+    "ratings": "4.4",
+    "developer": "Supercell"
+  },
+
+  {
+    "id": "34",
+    "title": "Plants vs Zombies 2",
+    "coverPhoto": "https://i.ibb.co.com/JD3rpCx/download-33.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2",
+    "description": "Plants vs Zombies 2 is a tower defense game where players use plants to stop zombies.",
+    "ratings": "4.6",
+    "developer": "EA Games"
+  },
+
+  {
+  "id": "35",
+  "title": "Age of Empires IV",
+  "coverPhoto": "https://i.ibb.co.com/3mD6LD5C/download-34.jpg",
+  "category": "Strategy",
+  "downloadLink": "https://www.ageofempires.com/games/aoeiv/",
+  "description": "Age of Empires IV is a historical strategy game where you can build various civilizations and advance toward world domination through epic battles.",
+  "ratings": "4.7",
+  "developer": "Relic Entertainment"
+  },
+
+  {
+    "id": "36",
+    "title": "Rise of Kingdoms",
+    "coverPhoto": "https://i.ibb.co.com/mVhLQD7J/download-35.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://rok.lilithgames.com/",
+    "description": "In this game, you can build your civilization, wage battles in new territories, and use strategy to achieve world domination.",
+    "ratings": "4.4",
+    "developer": "Lilith Games"
+  },
+
+  {
+    "id": "37",
+    "title": "Plague Inc.",
+    "coverPhoto": "https://i.ibb.co.com/jZbM2vNG/download-36.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://www.ndemiccreations.com/en/22-plague-inc",
+    "description": "Plague Inc. is a unique strategy game where you create a virus and attempt to spread it across the world.",
+    "ratings": "4.5",
+    "developer": "Ndemic Creations"
+  },
+
+  {
+    "id": "38",
+  "title": "Lords Mobile",
+  "coverPhoto": "https://i.ibb.co.com/wVJY3cd/download-37.jpg",
+  "category": "Strategy",
+  "downloadLink": "https://lordsmobile.igg.com/",
+  "description": "Lords Mobile is a real-time strategy and RPG hybrid where you build your empire, train heroes, and engage in massive battles to conquer kingdoms.",
+  "ratings": "4.4",
+  "developer": "IGG"
+  },
+
+  {
+    "id": "39",
+    "title": "Civilization VI",
+    "coverPhoto": "https://i.ibb.co.com/YBkVXwLC/download-38.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://civilization.com/",
+    "description": "Civilization VI is a turn-based strategy game where you build a civilization and lead it through the ages.",
+    "ratings": "4.7",
+    "developer": "2K Games"
+  },
+
+  {
+    "id": "40",
+    "title": "Total War: Three Kingdoms",
+    "coverPhoto": "https://i.ibb.co.com/JF8sK03P/download-39.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://www.totalwar.com/games/three-kingdoms/",
+    "description": "This game, based on the history of the Three Kingdoms of China, offers an exceptional strategy experience filled with massive battles and political intrigue.",
+    "ratings": "4.6",
+    "developer": "Creative Assembly"
+  },
+
+  {
+    "id": "41",
+    "title": "Pro Evolution Soccer 2024",
+    "coverPhoto": "https://i.ibb.co.com/p6Rr1nKY/download-40.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.konami.com/wepes/2024/",
+    "description": "PES 2024 is a realistic football game where players compete with the world's top teams.",
+    "ratings": "4.5",
+    "developer": "Konami"
+  },
+
+  {
+    "id": "42",
+    "title": "NBA 2K25",
+    "coverPhoto": "https://i.ibb.co.com/nFBHthp/download-41.jpg",
+    "category": "Sports",
+    "downloadLink": "https://nba.2k.com/25/",
+    "description": "NBA 2K25 is a realistic basketball game where players can compete with their favorite NBA teams.",
+    "ratings": "4.6",
+    "developer": "2K Sports"
+  },
+
+  {
+    "id": "43",
+    "title": "FIFA 25",
+    "coverPhoto": "https://i.ibb.co.com/KjXkqtY8/download-42.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/fifa/fifa25",
+    "description": "FIFA 25 is one of the most popular football games in the world, featuring realistic graphics and excellent control.",
+    "ratings": "4.8",
+    "developer": "EA Sports"
+  },
+
+  {
+    "id": "44",
+    "title": "Cricket 24",
+    "coverPhoto": "https://i.ibb.co.com/RGZ76hr2/download-43.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.bigant.com/cricket24/",
+    "description": "In Cricket 24, you can play matches with international teams, participate in tournaments, and aim to win the World Cup.",
+    "ratings": "4.4",
+    "developer": "Big Ant Studios"
+  },
+
+  {
+    "id": "45",
+    "title": "Tennis Clash",
+    "coverPhoto": "https://i.ibb.co.com/xqmm5phs/download-44.jpg",
+    "category": "Sports",
+    "downloadLink": "https://wildlifestudios.com/games/tennis-clash/",
+    "description": "Tennis Clash is a fast-paced online tennis game where players can compete in real-time PvP matches.",
+    "ratings": "4.3",
+    "developer": "Wildlife Studios"
+  },
+
+  {
+    "id": "46",
+    "title": "Golf Battle",
+    "coverPhoto": "https://i.ibb.co.com/Ngmj9pbh/download-45.jpg",
+    "category": "Sports",
+    "downloadLink": "https://miniclip.com/games/golf-battle/",
+    "description": "In Golf Battle, have fun playing mini golf with friends, with new challenges awaiting on every course.",
+    "ratings": "4.4",
+    "developer": "Miniclip"
+  },
+
+  {
+    "id": "47",
+    "title": "Madden NFL 25",
+    "coverPhoto": "https://i.ibb.co.com/JFqjC7h7/download-46.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/madden/madden-nfl-25",
+    "description": "Madden NFL 25 is one of the best American football games, featuring real teams and players.",
+    "ratings": "4.6",
+    "developer": "EA Sports"
+  },
+
+  {
+    "id": "48",
+    "title": "WWE 2K25",
+    "coverPhoto": "https://i.ibb.co.com/kgrPjJWS/download-47.jpg",
+    "category": "Sports",
+    "downloadLink": "https://wwe.2k.com/25/",
+    "description": "WWE 2K25 is a wrestling game where players can fight in the ring with popular wrestlers.",
+    "ratings": "4.5",
+    "developer": "2K Games"
+  },
+
+  {
+    "id": "49",
+    "title": "Skate City",
+    "coverPhoto": "https://i.ibb.co.com/jP0Rcyzn/images.jpg",
+    "category": "Sports",
+    "downloadLink": "https://skatecitygame.com/",
+    "description": "Skate City is a skateboarding game featuring various tricks and challenges on city streets.",
+    "ratings": "4.2",
+    "developer": "Snowman"
+  },
+  
+  {
+    "id": "50",
+    "title": "eFootball 2025",
+    "coverPhoto": "https://i.ibb.co.com/HDxSgfxJ/download-48.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.konami.com/efootball/",
+    "description": "eFootball 2025 is the new version of PES, offering enhanced graphics and a realistic football experience.",
+    "ratings": "4.7",
+    "developer": "Konami"
+  }
+]

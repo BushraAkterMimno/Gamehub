@@ -1,0 +1,166 @@
+[
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co.com/4gMLJK1X/download-12.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty: Mobile is an action-packed shooter game that teaches quick reflexes and teamwork on the battlefield.",
+    "ratings": "4.7",
+    "developer": "Activision"
+  },
+  
+  {
+    "id": "1",
+    "title": "Player Unknown's Battle Ground: PUBG",
+    "coverPhoto": "https://i.ibb.co.com/279RSBTx/HD-wallpaper-pubg-mobile-logo-pubg-logo-pubg-pubg-mobile-thumbnail.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+
+  {
+    "id": "3",
+    "title": "Modern Combat 5",
+    "coverPhoto": "https://i.ibb.co.com/8DgPRfJY/download-13.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.gameloft.com/en/game/modern-combat-5/",
+    "description": "Modern Combat 5 is a modern warfare FPS game featuring tactical missions and intense online battles.",
+    "ratings": "4.6",
+    "developer": "Gameloft"
+  },
+
+  {
+    "id": "5",
+    "title": "Bullet Force",
+    "coverPhoto": "https://i.ibb.co.com/v4TTCXkm/download-15.jpg",
+    "category": "FPS",
+    "downloadLink": "https://lucaswildgames.com/",
+    "description": "Bullet Force is a multiplayer online FPS game featuring a variety of weapons and maps.",
+    "ratings": "4.3",
+    "developer": "Lucas Wilde"
+  },
+
+  {
+    "id": "6",
+    "title": "Shadowgun Legends",
+    "coverPhoto": "https://i.ibb.co.com/nV0w2Tz/download-16.jpg",
+    "category": "FPS",
+    "downloadLink": "https://madfingergames.com/shadowgun-legends",
+    "description": "Shadowgun Legends is a sci-fi themed shooter game that combines missions, PvP battles, and an engaging storyline.",
+    "ratings": "4.5",
+    "developer": "MADFINGER Games"
+  },
+
+  {
+    "id": "11",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://i.ibb.co.com/SD3VKmK7/download-21.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt 9 is a high-speed racing game featuring real cars and stunning tracks.",
+    "ratings": "4.7",
+    "developer": "Gameloft"
+  },
+
+  {
+    "id": "14",
+    "title": "CSR Racing 2",
+    "coverPhoto": "https://i.ibb.co.com/JW1tTSv1/download-12.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.naturalmotion.com/csr-racing-2/",
+    "description": "CSR 2 is a drag racing game where speed and car customization are key to victory.",
+    "ratings": "4.5",
+    "developer": "NaturalMotion"
+  },
+
+  {
+    "id": "22",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/rRc8g0Sr/download-20.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a sandbox game where players can create infinite worlds using their imagination.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios"
+  },
+
+  {
+    "id": "23",
+    "title": "Terraria",
+    "coverPhoto": "https://i.ibb.co.com/zTPWr1bq/download-21.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://terraria.org/",
+    "description": "Terraria is a pixel-art adventure game where players engage in mining, building, and combat.",
+    "ratings": "4.6",
+    "developer": "Re-Logic"
+  },
+
+  {
+    "id": "25",
+    "title": "The Room: Old Sins",
+    "coverPhoto": "https://i.ibb.co.com/gLk9jMZD/download-23.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.fireproofgames.com/games/the-room-old-sins",
+    "description": "The Room is a puzzle and mystery-based game where players need to use their intelligence to solve challenges.",
+    "ratings": "4.7",
+    "developer": "Fireproof Games"
+  },
+
+  {
+  "id": "35",
+  "title": "Age of Empires IV",
+  "coverPhoto": "https://i.ibb.co.com/3mD6LD5C/download-34.jpg",
+  "category": "Strategy",
+  "downloadLink": "https://www.ageofempires.com/games/aoeiv/",
+  "description": "Age of Empires IV is a historical strategy game where you can build various civilizations and advance toward world domination through epic battles.",
+  "ratings": "4.7",
+  "developer": "Relic Entertainment"
+  },
+
+  {
+    "id": "36",
+    "title": "Rise of Kingdoms",
+    "coverPhoto": "https://i.ibb.co.com/mVhLQD7J/download-35.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://rok.lilithgames.com/",
+    "description": "In this game, you can build your civilization, wage battles in new territories, and use strategy to achieve world domination.",
+    "ratings": "4.4",
+    "developer": "Lilith Games"
+  },
+
+  {
+    "id": "39",
+    "title": "Civilization VI",
+    "coverPhoto": "https://i.ibb.co.com/YBkVXwLC/download-38.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://civilization.com/",
+    "description": "Civilization VI is a turn-based strategy game where you build a civilization and lead it through the ages.",
+    "ratings": "4.7",
+    "developer": "2K Games"
+  },
+
+  {
+    "id": "43",
+    "title": "FIFA 25",
+    "coverPhoto": "https://i.ibb.co.com/KjXkqtY8/download-42.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/fifa/fifa25",
+    "description": "FIFA 25 is one of the most popular football games in the world, featuring realistic graphics and excellent control.",
+    "ratings": "4.8",
+    "developer": "EA Sports"
+  },
+
+  {
+    "id": "47",
+    "title": "Madden NFL 25",
+    "coverPhoto": "https://i.ibb.co.com/JFqjC7h7/download-46.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/madden/madden-nfl-25",
+    "description": "Madden NFL 25 is one of the best American football games, featuring real teams and players.",
+    "ratings": "4.6",
+    "developer": "EA Sports"
+  }
+]

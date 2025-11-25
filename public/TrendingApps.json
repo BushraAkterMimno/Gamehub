@@ -1,0 +1,166 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknown's Battle Ground: PUBG",
+    "coverPhoto": "https://i.ibb.co.com/279RSBTx/HD-wallpaper-pubg-mobile-logo-pubg-logo-pubg-pubg-mobile-thumbnail.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co.com/4gMLJK1X/download-12.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty: Mobile is an action-packed shooter game that teaches quick reflexes and teamwork on the battlefield.",
+    "ratings": "4.7",
+    "developer": "Activision"
+  },
+
+  {
+    "id": "7",
+    "title": "Dead Trigger 2",
+    "coverPhoto": "https://i.ibb.co.com/5htX9HnN/download-12.jpg",
+    "category": "FPS",
+    "downloadLink": "https://i.ibb.co.com/LX1gH3jJ/download-17.jpg",
+    "description": "Dead Trigger 2 is a zombie shooter game where players must fight to survive against endless hordes of the undead.",
+    "ratings": "4.4",
+    "developer": "MADFINGER Games"
+  },
+
+  {
+    "id": "11",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://i.ibb.co.com/SD3VKmK7/download-21.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt 9 is a high-speed racing game featuring real cars and stunning tracks.",
+    "ratings": "4.7",
+    "developer": "Gameloft"
+  },
+
+  {
+    "id": "14",
+    "title": "CSR Racing 2",
+    "coverPhoto": "https://i.ibb.co.com/JW1tTSv1/download-12.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.naturalmotion.com/csr-racing-2/",
+    "description": "CSR 2 is a drag racing game where speed and car customization are key to victory.",
+    "ratings": "4.5",
+    "developer": "NaturalMotion"
+  },
+
+  {
+    "id": "17",
+    "title": "Rebel Racing",
+    "coverPhoto": "https://i.ibb.co.com/3ypkVhY0/download-15.jpg",
+    "category": "Racing",
+    "downloadLink": "https://www.hutch.io/our-games/rebel-racing/",
+    "description": "Rebel Racing is an American-style road racing game that offers a real-time driving experience.",
+    "ratings": "4.4",
+    "developer": "Hutch Games"
+  },
+
+  {
+    "id": "21",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/TxD2vcQg/download-19.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "An open-world adventure game where players can explore a magical, battle-filled, and mysterious world.",
+    "ratings": "4.7",
+    "developer": "HoYoverse"
+  },
+
+  {
+    "id": "22",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/rRc8g0Sr/download-20.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a sandbox game where players can create infinite worlds using their imagination.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios"
+  },
+
+  {
+    "id": "23",
+    "title": "Terraria",
+    "coverPhoto": "https://i.ibb.co.com/zTPWr1bq/download-21.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://terraria.org/",
+    "description": "Terraria is a pixel-art adventure game where players engage in mining, building, and combat.",
+    "ratings": "4.6",
+    "developer": "Re-Logic"
+  },
+
+  {
+    "id": "31",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/6JWKcc0G/download-30.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Clash of Clans is a strategy game where players build their village and launch attacks on others.",
+    "ratings": "4.7",
+    "developer": "Supercell"
+  },
+
+  {
+    "id": "36",
+    "title": "Rise of Kingdoms",
+    "coverPhoto": "https://i.ibb.co.com/mVhLQD7J/download-35.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://rok.lilithgames.com/",
+    "description": "In this game, you can build your civilization, wage battles in new territories, and use strategy to achieve world domination.",
+    "ratings": "4.4",
+    "developer": "Lilith Games"
+  },
+
+  {
+    "id": "39",
+    "title": "Civilization VI",
+    "coverPhoto": "https://i.ibb.co.com/YBkVXwLC/download-38.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://civilization.com/",
+    "description": "Civilization VI is a turn-based strategy game where you build a civilization and lead it through the ages.",
+    "ratings": "4.7",
+    "developer": "2K Games"
+  },
+
+  {
+    "id": "43",
+    "title": "FIFA 25",
+    "coverPhoto": "https://i.ibb.co.com/KjXkqtY8/download-42.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/fifa/fifa25",
+    "description": "FIFA 25 is one of the most popular football games in the world, featuring realistic graphics and excellent control.",
+    "ratings": "4.8",
+    "developer": "EA Sports"
+  },
+
+  {
+    "id": "47",
+    "title": "Madden NFL 25",
+    "coverPhoto": "https://i.ibb.co.com/JFqjC7h7/download-46.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/madden/madden-nfl-25",
+    "description": "Madden NFL 25 is one of the best American football games, featuring real teams and players.",
+    "ratings": "4.6",
+    "developer": "EA Sports"
+  },
+  
+  {
+    "id": "50",
+    "title": "eFootball 2025",
+    "coverPhoto": "https://i.ibb.co.com/HDxSgfxJ/download-48.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.konami.com/efootball/",
+    "description": "eFootball 2025 is the new version of PES, offering enhanced graphics and a realistic football experience.",
+    "ratings": "4.7",
+    "developer": "Konami"
+  }
+]
