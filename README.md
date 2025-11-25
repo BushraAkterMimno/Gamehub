@@ -1,48 +1,49 @@
-🎮 GameHub – Modern Gaming Platform
+# 🎮 GameHub – Modern Gaming Platform
 
 A fully responsive gaming web application built with React, Vite, Tailwind CSS, Firebase Authentication, and React Router.
 Users can browse games, view details, and log in using Email/Password or Google Authentication.
 
-⭐ Features
-🔐 Authentication
+## ⭐ Features
+### 🔐 Authentication
 
-Email & Password Registration
+- Email & Password Registration
 
-Login with Email
+- Login with Email
 
-Google Login (Firebase Authentication)
+- Google Login (Firebase Authentication)
 
-Profile info auto-sync
+- Profile info auto-sync
 
-Protected Routes
+- Protected Routes
 
-🎯 Core Features
+## 🎯 Core Features
 
-Browse Popular Games
+- Browse Popular Games
 
-View detailed game information
+- View detailed game information
 
-Download game externally
+- Download game externally
 
-Smooth UI with Dark Mode style
+- Smooth UI with Dark Mode style
 
-Beautiful card layout
+- Beautiful card layout
 
-Responsive for all devices
+- Responsive for all devices
 
-🗂 Data Handling
+## 🗂 Data Handling
 
-Game data loaded from PopularApps.json
+- Game data loaded from PopularApps.json
 
-Dynamic routing using React Router
+- Dynamic routing using React Router
 
-Error-handling added for missing data
+- Error-handling added for missing data
 
-🛠️ Technologies Used
-Purpose	Tech
-Frontend	React, Vite
-Styling	Tailwind CSS
-Routing	React Router
-Auth	Firebase Authentication
-State	React Context API
-Deployment	Netlify
+## 🛠️ Technologies Used
+
+- Frontend -	React, Vite
+- Styling -	Tailwind CSS
+- Routing -	React Router
+- Auth -	Firebase Authentication
+- State -	React Context API
+
+##  Live Demo: https://gamehub-3c3e3.web.app/
